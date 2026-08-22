@@ -1,0 +1,10 @@
+name: github-studio
+version: 1.1.0
+description: Native GitHub repository and activity explorer for Hermes Desktop
+author: Kok Tong Tan
+manifest_version: 2
+api_version: 1
+license: MIT
+tags: [github, desktop, repositories, activity]
+provides_tools: []
+provides_hooks: []
